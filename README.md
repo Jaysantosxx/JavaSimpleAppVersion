@@ -151,5 +151,5 @@ mvn test
 
 ---
 <div align="center">
-  Desenvolvido com ☕ Java e boas práticas de engenharia de software por <a href="https://github.com/Jaysantosxx">Jaysantosxx</a>.
+  Desenvolvido com direitos autorais e boas práticas de engenharia de software por <a href="https://github.com/Jaysantosxx">Jaysantosxx</a>.
 </div>
