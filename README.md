@@ -25,15 +25,7 @@ Ideal para estudantes de Engenharia de Software, entusiastas de estruturas de da
 
 ### Demonstração Visual no Console
 
-```text
-Algoritmo: QUICK SORT | Ordem: CRESCENTE (az) | Passo: 04
-
-  *
-  *     *
-  *  *  *     *
-  *  *  *  *  *
- [4][2][3][1][2]  --->  Ordenando...
-```
+<img width="330" height="650" alt="image" src="https://github.com/user-attachments/assets/d472755d-0b4c-4b49-89ef-665675fdfc01" />
 
 ---
 
