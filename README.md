@@ -102,11 +102,6 @@ O projeto foi construído aplicando **Arquitetura Hexagonal Simplificada (Portas
 
 > **Regra de Ouro da Dependência:** Todas as setas apontam exclusivamente para o **Domínio**. O núcleo de negócio não conhece console, argumentos de terminal ou tempo de espera.
 
-<div align="center">
-  <img src="savdrs.png" alt="Diagrama de Arquitetura do SAV" width="750"/>
-  <p><em>Diagrama estrutural de camadas e fluxo de dependências do SAV.</em></p>
-</div>
-
 ### Estrutura de Diretórios
 
 ```text
@@ -153,6 +148,7 @@ mvn test
 ```
 
 **O que é validado:**
+
 ✅ Correção de todos os algoritmos (`Bubble`, `Selection`, `Quick`) em ordem crescente e decrescente.
 
 ✅ Casos de borda: listas vazias, listas com 1 único elemento e listas aleatórias.
