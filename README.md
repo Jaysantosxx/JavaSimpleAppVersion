@@ -17,13 +17,13 @@
 
 ---
 
-## 🎯 Sobre o Projeto
+##  Sobre o Projeto
 
 O **Sort Algorithm Visualizer** é um visualizador em console desenvolvido em **Java 17+** que transforma listas de números ou letras em **gráficos de barras feitos de asteriscos (`*`)**, animando cada comparação e troca em tempo real.
 
-Ideal para estudantes de Ciência da Computação, entusiastas de estruturas de dados e desenvolvedores que desejam observar na prática a diferença de comportamento e eficiência entre os principais algoritmos de ordenação.
+Ideal para estudantes de Engenharia de Software, entusiastas de estruturas de dados e desenvolvedores que desejam observar na prática a diferença de comportamento e eficiência entre os principais algoritmos de ordenação.
 
-### ✨ Demonstração Visual no Console
+### Demonstração Visual no Console
 
 ```text
 Algoritmo: QUICK SORT | Ordem: CRESCENTE (az) | Passo: 04
@@ -37,9 +37,9 @@ Algoritmo: QUICK SORT | Ordem: CRESCENTE (az) | Passo: 04
 
 ---
 
-## 🚀 Como Executar
+## Como Executar
 
-### 📋 Pré-requisitos
+### Pré-requisitos
 * **JDK 17** ou superior instalado.
 * **Apache Maven** (opcional, mas recomendado).
 
@@ -65,7 +65,7 @@ java -cp out sav.Main t=c v=d,b,a,c o=za s=0
 
 ---
 
-## 🎛️ Painel de Controle (Parâmetros CLI)
+## Painel de Controle (Parâmetros CLI)
 
 Você controla toda a execução passando argumentos no formato `chave=valor` diretamente na linha de comando:
 
@@ -96,7 +96,7 @@ Você controla toda a execução passando argumentos no formato `chave=valor` di
 
 ---
 
-## 🏗️ Arquitetura & Design Patterns
+## Arquitetura & Design Patterns
 
 O projeto foi construído aplicando **Arquitetura Hexagonal Simplificada (Portas e Adaptadores)** combinada com os padrões **Strategy**, **Factory/Registry** e **Observer**.
 
@@ -107,7 +107,7 @@ O projeto foi construído aplicando **Arquitetura Hexagonal Simplificada (Portas
   <p><em>Diagrama estrutural de camadas e fluxo de dependências do SAV.</em></p>
 </div>
 
-### 📂 Estrutura de Diretórios
+### Estrutura de Diretórios
 
 ```text
 src/main/java/sav/
