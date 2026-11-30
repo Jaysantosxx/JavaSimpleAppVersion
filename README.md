@@ -43,20 +43,20 @@ Algoritmo: QUICK SORT | Ordem: CRESCENTE (az) | Passo: 04
 * **JDK 17** ou superior instalado.
 * **Apache Maven** (opcional, mas recomendado).
 
-### 1️⃣ Clonando o Repositório
+### 1- Clonando o Repositório
 ```bash
 git clone https://github.com/Jaysantosxx/JavaSimpleAppVersion.git
 cd JavaSimpleAppVersion/VisualizerProject
 ```
 
-### 2️⃣ Executando com Maven (Recomendado)
+### 2️- Executando com Maven (Recomendado)
 Compile, empacote e execute o `.jar` gerado:
 ```bash
 mvn package
 java -jar target/sort-algorithm-visualizer-1.0.0.jar t=n in=r r=8 a=quick
 ```
 
-### 3️⃣ Executando sem Maven (Java Puro)
+### 3️- Executando sem Maven (Java Puro)
 Compile manualmente os arquivos `.java` e execute a classe principal:
 ```bash
 javac -d out $(find src/main -name '*.java')
@@ -79,7 +79,7 @@ Você controla toda a execução passando argumentos no formato `chave=valor` di
 | **`v`** | **Valores Manuais** | Lista separada por vírgulas (ex: `3,1,2` ou `d,b,a`) | **Obrigatório** se manual |
 | **`s`** | **Velocidade (Pausa)** | Tempo em milissegundos (`inteiro ≥ 0`) | `500` |
 
-### 💡 Exemplos Práticos de Uso
+###  Exemplos Práticos de Uso
 
 * **Quick Sort com 10 números aleatórios:**
   ```bash
@@ -111,14 +111,14 @@ O projeto foi construído aplicando **Arquitetura Hexagonal Simplificada (Portas
 
 ```text
 src/main/java/sav/
-├── Main.java                      # 🔌 Raiz de composição (injeção de dependências)
-├── cli/                           # 📥 Adaptador de Entrada
+├── Main.java                      #  Raiz de composição (injeção de dependências)
+├── cli/                           #  Adaptador de Entrada
 │   └── ArgumentParser.java        #    Converte e valida chave=valor → VisualizationRequest
-├── application/                   # ⚙️ Camada de Aplicação (Casos de Uso)
+├── application/                   #  Camada de Aplicação (Casos de Uso)
 │   ├── VisualizationService.java  #    Orquestra a geração, ordenação e exibição
 │   ├── VisualizationRequest.java  #    DTO imutável e validado da requisição
 │   └── Pacer.java                 #    Controle de ritmo/pausa (injetável e mockável nos testes)
-├── domain/                        # 🧠 Núcleo de Domínio (Regras puras, zero I/O)
+├── domain/                        #  Núcleo de Domínio (Regras puras, zero I/O)
 │   ├── SortOrder.java             #    Enum de direção (AZ / ZA)
 │   ├── algorithm/                 #    [Pattern: Strategy + Registry]
 │   │   ├── SortAlgorithm.java     #    Contrato dos algoritmos
@@ -128,21 +128,23 @@ src/main/java/sav/
 │   └── element/                   #    [Pattern: Strategy por tipo de dado]
 │       ├── ElementKind.java, ElementKinds.java
 │       └── NumberKind.java, CharKind.java
-└── render/                        # 🖥️ Adaptador de Saída
+└── render/                        #  Adaptador de Saída
     └── ConsoleRenderer.java       #    Implementa SortObserver desenhando barras de '*'
 ```
 
-### 🧩 Extensibilidade (Open/Closed Principle)
+### Extensibilidade (Open/Closed Principle)
 
 Graças ao desacoplamento, evoluir o sistema não exige modificar o código existente:
 
-* ➕ **Adicionar um novo Algoritmo:** Crie uma classe implementando `SortAlgorithm` e registre-a em `SortAlgorithms`. Nenhuma outra classe precisa ser alterada.
-* ➕ **Suportar novos Tipos de Dados (ex: `Double`, `String`):** Implemente `ElementKind<T>` e adicione o mapeamento em `ElementKinds`.
-* ➕ **Criar uma Interface Gráfica (Swing, JavaFX, Web):** Crie um novo adaptador de saída implementando `SortObserver` e injete-o no `Main`. O domínio permanece 100% intacto.
+➕ **Adicionar um novo Algoritmo:** Crie uma classe implementando `SortAlgorithm` e registre-a em `SortAlgorithms`. Nenhuma outra classe precisa ser alterada.
+
+➕ **Suportar novos Tipos de Dados (ex: `Double`, `String`):** Implemente `ElementKind<T>` e adicione o mapeamento em `ElementKinds`.
+
+➕ **Criar uma Interface Gráfica (Swing, JavaFX, Web):** Crie um novo adaptador de saída implementando `SortObserver` e injete-o no `Main`. O domínio permanece 100% intacto.
 
 ---
 
-## 🧪 Testes Automatizados
+## Testes Automatizados
 
 O projeto conta com uma suíte de testes unitários e de integração garantindo a confiabilidade do sistema sem depender de `Thread.sleep` (graças à interface `Pacer`).
 
@@ -151,10 +153,13 @@ mvn test
 ```
 
 **O que é validado:**
-* ✅ Correção de todos os algoritmos (`Bubble`, `Selection`, `Quick`) em ordem crescente e decrescente.
-* ✅ Casos de borda: listas vazias, listas com 1 único elemento e listas aleatórias.
-* ✅ Validação rigorosa de parâmetros inválidos no `ArgumentParser`.
-* ✅ Fluxo completo de ponta a ponta do `VisualizationService`.
+✅ Correção de todos os algoritmos (`Bubble`, `Selection`, `Quick`) em ordem crescente e decrescente.
+
+✅ Casos de borda: listas vazias, listas com 1 único elemento e listas aleatórias.
+
+✅ Validação rigorosa de parâmetros inválidos no `ArgumentParser`.
+
+✅ Fluxo completo de ponta a ponta do `VisualizationService`.
 
 ---
 <div align="center">
